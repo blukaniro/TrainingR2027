@@ -124,7 +124,7 @@ model_three_way <- aov(
 summary(model_three_way)
 ```
 
-# 分割区法と二方分割区法
+# 分割区法と二方分割法
 ```r
 # 分割区法
 model_split_plot <- aov(
