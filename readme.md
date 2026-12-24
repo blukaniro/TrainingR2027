@@ -150,7 +150,7 @@ summary(model_strip_plot)
 d001 <- read.table("001.txt", header = T)
 model_crd <- aov(SDW ~ Treatment, data = d001)
 tukey_crd <- TukeyHSD(model_crd, which = "Treatment")
-tukey_cbd
+tukey_crd
 
 model_rcbd <- aov(SDW ~ Rep + Treatment, data = d001)
 tukey_rcbd <- TukeyHSD(model_rcbd, which = "Treatment")
